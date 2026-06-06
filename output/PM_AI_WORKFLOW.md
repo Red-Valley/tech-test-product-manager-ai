@@ -1,4 +1,4 @@
-# PM_AI_WORKFLOW.md
+# PM_AI_WORKFLOW
 
 ## Tools & How I Used Them
 
